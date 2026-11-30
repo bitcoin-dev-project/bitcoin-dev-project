@@ -57,7 +57,7 @@ const BossBanner = () => {
                         rel="noopener noreferrer"
                         aria-label="Apply by December 31 for the BOSS Challenge"
                         className="inline-flex min-h-11 items-center justify-center whitespace-nowrap rounded-lg bg-orange-400 px-4 py-2.5 text-sm font-bold text-brand-dark transition-colors hover:bg-orange-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-400 motion-reduce:transition-none"
-                        href="https://bosschallenge.xyz"
+                        href="https://bosschallenge.xyz/?ref=bdp-website"
                     >
                         Apply by December 31
                     </a>
