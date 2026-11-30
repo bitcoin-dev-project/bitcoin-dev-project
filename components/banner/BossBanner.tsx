@@ -53,7 +53,6 @@ const BossBanner = () => {
                         Start your career in bitcoin open source.
                     </p>
                     <a
-                        onClick={handleClose}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Apply by December 31 for the BOSS Challenge"
