@@ -779,6 +779,19 @@
     "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
   },
   {
+    "url": "https://github.com/lightningnetwork/lnd/issues/8460",
+    "publishedAt": "2024-02-05T09:31:35Z",
+    "title": "LNWL: Neutrino rescan ended with error: unable to register block subscription",
+    "labels": [
+      "bug",
+      "neutrino",
+      "test flake",
+      "possible-bug",
+      "quarantine"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
+  },
+  {
     "url": "https://github.com/lightningnetwork/lnd/issues/8461",
     "publishedAt": "2024-02-05T18:26:00Z",
     "title": "[bug]: htlcswitch should reforward settle/fails from closed channels",
@@ -1111,17 +1124,6 @@
       "bug",
       "payments",
       "P2",
-      "blinded paths"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
-  },
-  {
-    "url": "https://github.com/lightningnetwork/lnd/issues/9256",
-    "publishedAt": "2024-11-12T01:04:03Z",
-    "title": "[bug]: `lncli addinvoice --blind --amt 0` does not work",
-    "labels": [
-      "bug",
-      "invoices",
       "blinded paths"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"

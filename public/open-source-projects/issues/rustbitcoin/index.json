@@ -31,16 +31,6 @@
     "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
   },
   {
-    "url": "https://github.com/rust-bitcoin/rust-bitcoin/issues/1307",
-    "publishedAt": "2022-10-03T15:07:59Z",
-    "title": "Fuzz error in `deserialize_psbt` target",
-    "labels": [
-      "bug",
-      "Tests"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
-  },
-  {
     "url": "https://github.com/rust-bitcoin/rust-bitcoin/issues/1327",
     "publishedAt": "2022-10-19T01:15:23Z",
     "title": "Review all data structures to ensure that they maintain invariants while deserializing from serde",
