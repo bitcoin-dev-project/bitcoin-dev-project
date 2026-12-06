@@ -72,15 +72,6 @@
     "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
   },
   {
-    "url": "https://github.com/rust-bitcoin/rust-bitcoin/issues/2681",
-    "publishedAt": "2024-04-12T19:28:34Z",
-    "title": "Bug on witness verification (witness flag but empty witnesses)",
-    "labels": [
-      "bug"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
-  },
-  {
     "url": "https://github.com/rust-bitcoin/rust-bitcoin/issues/3302",
     "publishedAt": "2024-09-04T17:26:09Z",
     "title": "Decide what to do about undocumented `Witness::push` panics",
