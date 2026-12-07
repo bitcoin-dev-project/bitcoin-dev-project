@@ -80,5 +80,15 @@
       "1.0"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
+  },
+  {
+    "url": "https://github.com/rust-bitcoin/rust-bitcoin/issues/7325",
+    "publishedAt": "2026-12-07T14:17:42Z",
+    "title": "Optimize `nth` and `nth_back` of `witness::IntoIter`",
+    "labels": [
+      "good first issue",
+      "perf"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
   }
 ]
