@@ -11,17 +11,6 @@
     "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
   },
   {
-    "url": "https://github.com/rust-bitcoin/rust-bitcoin/issues/827",
-    "publishedAt": "2022-02-10T19:05:18Z",
-    "title": "Audit serde impls for uses of custom error",
-    "labels": [
-      "good first issue",
-      "1.0",
-      "error handling"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
-  },
-  {
     "url": "https://github.com/rust-bitcoin/rust-bitcoin/issues/1263",
     "publishedAt": "2022-09-12T23:34:40Z",
     "title": "sighash_ecdsa mishandles taproot output",
@@ -67,16 +56,6 @@
     "labels": [
       "bug",
       "1.0"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
-  },
-  {
-    "url": "https://github.com/rust-bitcoin/rust-bitcoin/issues/7325",
-    "publishedAt": "2026-12-07T14:17:42Z",
-    "title": "Optimize `nth` and `nth_back` of `witness::IntoIter`",
-    "labels": [
-      "good first issue",
-      "perf"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/37084147?v=4"
   }
