@@ -69,5 +69,16 @@
       "good first issue"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/125623455?v=4"
+  },
+  {
+    "url": "https://github.com/payjoin/rust-payjoin/issues/2146",
+    "publishedAt": "2026-12-16T08:38:15Z",
+    "title": "Optional dependencies accidentally exposeed as features",
+    "labels": [
+      "bug",
+      "api",
+      "dependencies"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/125623455?v=4"
   }
 ]
