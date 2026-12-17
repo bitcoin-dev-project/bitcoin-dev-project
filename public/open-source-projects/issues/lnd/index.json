@@ -338,17 +338,6 @@
     "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
   },
   {
-    "url": "https://github.com/lightningnetwork/lnd/issues/7220",
-    "publishedAt": "2022-12-01T03:45:06Z",
-    "title": "[feature]: New rpc for generating pre-image and corresponding hash",
-    "labels": [
-      "enhancement",
-      "rpc",
-      "good first issue"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
-  },
-  {
     "url": "https://github.com/lightningnetwork/lnd/issues/7222",
     "publishedAt": "2022-12-01T16:27:57Z",
     "title": "[bug]: Unable to find a path to destination",
@@ -1123,6 +1112,17 @@
       "bug",
       "invoices",
       "blinded paths"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
+  },
+  {
+    "url": "https://github.com/lightningnetwork/lnd/issues/9294",
+    "publishedAt": "2024-11-21T13:34:14Z",
+    "title": "[bug]: maxbackoff not respected",
+    "labels": [
+      "bug",
+      "p2p",
+      "P2"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
   }
