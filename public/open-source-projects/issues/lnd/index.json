@@ -864,18 +864,6 @@
     "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
   },
   {
-    "url": "https://github.com/lightningnetwork/lnd/issues/8666",
-    "publishedAt": "2024-04-19T13:32:57Z",
-    "title": "[bug]: Race in SQLITE dependency ?",
-    "labels": [
-      "bug",
-      "database",
-      "data-race",
-      "dependencies"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
-  },
-  {
     "url": "https://github.com/lightningnetwork/lnd/issues/8671",
     "publishedAt": "2024-04-20T00:02:49Z",
     "title": "[bug]: Running LND becomes very slow on macOS (arm64) compared to Linux (ubuntu 22.04 aarch64)",
@@ -1019,16 +1007,6 @@
     "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
   },
   {
-    "url": "https://github.com/lightningnetwork/lnd/issues/9055",
-    "publishedAt": "2024-09-01T22:45:38Z",
-    "title": "[bug]: Failed recover on-chain testnet funds with neutrino",
-    "labels": [
-      "bug",
-      "neutrino"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
-  },
-  {
     "url": "https://github.com/lightningnetwork/lnd/issues/9093",
     "publishedAt": "2024-09-12T15:28:23Z",
     "title": "[bug]: Fault in the docker reproducible release-build, compile process on macOS",
@@ -1046,18 +1024,6 @@
       "bug",
       "fees",
       "utxo sweeping"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
-  },
-  {
-    "url": "https://github.com/lightningnetwork/lnd/issues/9108",
-    "publishedAt": "2024-09-16T17:05:52Z",
-    "title": "[bug]: Newly generated wallet chain sync sometimes takes a very long time",
-    "labels": [
-      "bug",
-      "wallet",
-      "backend",
-      "init"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
   },
@@ -1122,6 +1088,36 @@
     "labels": [
       "bug",
       "p2p",
+      "P2"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
+  },
+  {
+    "url": "https://github.com/lightningnetwork/lnd/issues/9308",
+    "publishedAt": "2024-11-26T14:57:49Z",
+    "title": "[bug]: htlcswitch may crash upon shutdown because of a race in WaitGroup",
+    "labels": [
+      "bug",
+      "needs triage"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
+  },
+  {
+    "url": "https://github.com/lightningnetwork/lnd/issues/9340",
+    "publishedAt": "2024-12-09T12:20:47Z",
+    "title": "[bug]: Make Registering HTLC Attempt and SendPayment atomic",
+    "labels": [
+      "bug",
+      "payments"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
+  },
+  {
+    "url": "https://github.com/lightningnetwork/lnd/issues/9353",
+    "publishedAt": "2024-12-12T13:20:41Z",
+    "title": "[bug]: LND falls out of sync when Bitcoin Core's IP address changes",
+    "labels": [
+      "bug",
       "P2"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/13424735?v=4"
