@@ -25,5 +25,14 @@
       "bug"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk-ffi/issues/1176",
+    "publishedAt": "2026-12-18T20:23:32Z",
+    "title": "One caught panic permanently breaks a Wallet or Psbt",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
   }
 ]
