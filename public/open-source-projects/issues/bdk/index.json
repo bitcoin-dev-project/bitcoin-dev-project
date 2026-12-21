@@ -164,5 +164,14 @@
       "bug"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk/issues/2497",
+    "publishedAt": "2026-12-21T12:09:36Z",
+    "title": "bdk_electrum: one missing previous transaction fails the whole scan when fetch_prev_txouts is set",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
   }
 ]
