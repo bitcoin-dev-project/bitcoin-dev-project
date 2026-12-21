@@ -34,5 +34,23 @@
       "bug"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk-ffi/issues/1179",
+    "publishedAt": "2026-12-21T16:42:41Z",
+    "title": "Psbt::sign signs non-ALL sighashes and unverified prevouts without checks or documentation",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk-ffi/issues/1180",
+    "publishedAt": "2026-12-21T16:44:46Z",
+    "title": "Psbt extract_tx, extract_tx_with_fee_rate_limit, finalize and sign panic on non_witness_utxo with out-of-range vout",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
   }
 ]

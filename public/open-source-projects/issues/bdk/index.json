@@ -173,5 +173,41 @@
       "bug"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk/issues/2498",
+    "publishedAt": "2026-12-21T16:08:24Z",
+    "title": "CanonicalViewTask reports an assume_canonical ancestor as Unconfirmed when its descendant is directly anchored",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk/issues/2499",
+    "publishedAt": "2026-12-21T16:13:08Z",
+    "title": "taints_unowned treats non-coinbase txs with no inputs or null prevouts as trusted",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk/issues/2500",
+    "publishedAt": "2026-12-21T17:58:22Z",
+    "title": "LocalChain::apply_update drops an existing checkpoint when the update only has a placeholder at that height",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk/issues/2501",
+    "publishedAt": "2026-12-21T18:00:03Z",
+    "title": "IndexedTxGraph drops conflicts of relevant txs when the conflict is transitive or in the same batch",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
   }
 ]
