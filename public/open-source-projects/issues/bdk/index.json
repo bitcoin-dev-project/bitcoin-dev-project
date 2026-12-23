@@ -209,5 +209,14 @@
       "bug"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoindevkit/bdk/issues/2503",
+    "publishedAt": "2026-12-23T18:24:07Z",
+    "title": "`bdk_esplora`: sync returns an update that can't connect if the server is behind the local chain",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/62867074?v=4"
   }
 ]
