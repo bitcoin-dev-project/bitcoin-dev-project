@@ -8,5 +8,45 @@
       "help wanted"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
+  },
+  {
+    "url": "https://github.com/stratum-mining/stratum/issues/2582",
+    "publishedAt": "2026-12-23T22:46:14Z",
+    "title": "`channels_sv2`: `JobFactory` adds up coinbase output values without an overflow check (`new_standard_job` + `new_extended_job` + `new_coinbase_tx_prefix_and_suffix` + `new_custom_job`)",
+    "labels": [
+      "bug",
+      "channels-sv2"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
+  },
+  {
+    "url": "https://github.com/stratum-mining/stratum/issues/2583",
+    "publishedAt": "2026-12-23T22:46:53Z",
+    "title": "`channels_sv2`: `JobFactory::new_extended_job_from_prebuilt_job` allocates `full_extranonce_size` bytes without bounding it",
+    "labels": [
+      "bug",
+      "channels-sv2"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
+  },
+  {
+    "url": "https://github.com/stratum-mining/stratum/issues/2584",
+    "publishedAt": "2026-12-23T22:47:23Z",
+    "title": "`channels_sv2`: `VardiffState::increment_shares_since_last_update` overflows its `u32` counter",
+    "labels": [
+      "bug",
+      "channels-sv2"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
+  },
+  {
+    "url": "https://github.com/stratum-mining/stratum/issues/2585",
+    "publishedAt": "2026-12-23T22:47:49Z",
+    "title": "`channels_sv2`: public error variants nothing constructs",
+    "labels": [
+      "bug",
+      "channels-sv2"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
   }
 ]
