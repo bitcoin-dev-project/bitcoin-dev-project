@@ -72,5 +72,14 @@
       "good first issue"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/141053413?v=4"
+  },
+  {
+    "url": "https://github.com/bitcoin-dev-project/sim-ln/issues/324",
+    "publishedAt": "2026-12-27T22:44:23Z",
+    "title": "Bug: CLN v26.12 payments fail because keysend is deprecated",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/141053413?v=4"
   }
 ]
