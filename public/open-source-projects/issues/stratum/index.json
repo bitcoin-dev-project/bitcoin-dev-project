@@ -20,29 +20,29 @@
     "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
   },
   {
-    "url": "https://github.com/stratum-mining/stratum/issues/2583",
-    "publishedAt": "2026-12-23T22:46:53Z",
-    "title": "`channels_sv2`: `JobFactory::new_extended_job_from_prebuilt_job` allocates `full_extranonce_size` bytes without bounding it",
-    "labels": [
-      "bug",
-      "channels-sv2"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
-  },
-  {
-    "url": "https://github.com/stratum-mining/stratum/issues/2584",
-    "publishedAt": "2026-12-23T22:47:23Z",
-    "title": "`channels_sv2`: `VardiffState::increment_shares_since_last_update` overflows its `u32` counter",
-    "labels": [
-      "bug",
-      "channels-sv2"
-    ],
-    "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
-  },
-  {
     "url": "https://github.com/stratum-mining/stratum/issues/2585",
     "publishedAt": "2026-12-23T22:47:49Z",
     "title": "`channels_sv2`: public error variants nothing constructs",
+    "labels": [
+      "bug",
+      "channels-sv2"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
+  },
+  {
+    "url": "https://github.com/stratum-mining/stratum/issues/2604",
+    "publishedAt": "2026-12-29T19:00:18Z",
+    "title": "`channels_sv2`: server `ExtendedChannel::validate_share` does not count a share it refuses when the job gives no merkle root",
+    "labels": [
+      "bug",
+      "channels-sv2"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/78796858?v=4"
+  },
+  {
+    "url": "https://github.com/stratum-mining/stratum/issues/2605",
+    "publishedAt": "2026-12-29T19:00:22Z",
+    "title": "`channels_sv2`: server channels open with pool and miner tags that no template job can carry (`standard` + `extended` + `group`)",
     "labels": [
       "bug",
       "channels-sv2"
