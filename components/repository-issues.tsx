@@ -30,8 +30,7 @@ const RepositoryIssues = ({ issues }: { issues: IssueCardElement[] }) => {
         currentFilterValuesAndKeys,
         onlyFilterValues,
         sortKey,
-        searchQuery,
-        addFilterParam
+        searchQuery
     } = useUrlManager()
 
     const { filterValues: filterSortSearchValues } = extractFilterValues(
@@ -112,7 +111,6 @@ const RepositoryIssues = ({ issues }: { issues: IssueCardElement[] }) => {
                                             }
                                             index={index}
                                             keys={filterValues}
-                                            addFilterParam={addFilterParam}
                                         />
                                     </section>
                                 ))
@@ -145,13 +143,11 @@ export default RepositoryIssues
 function IssueCard({
     issue,
     index,
-    keys,
-    addFilterParam
+    keys
 }: {
     issue: IssueCardElement
     index: number
     keys: Array<{ [key: string]: string }>
-    addFilterParam: (key: string, value: string) => void
 }) {
     return (
         <div
@@ -160,12 +156,12 @@ function IssueCard({
         >
             <div className="flex flex-col justify-between">
                 <div className="flex items-center justify-between gap-2 flex-wrap">
-                    <section
-                        className="flex gap-2 items-center cursor-pointer"
-                        onClick={() =>
-                            addFilterParam("repo", issue.repo.toLowerCase())
-                        }
-                        data-umami-event={`${slugify(issue.repo)}-repo-filter-clicked`}
+                    <Link
+                        href={issue.repoUrl}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                        className="flex gap-2 items-center"
+                        data-umami-event={`${slugify(issue.repo)}-repo-url-clicked`}
                     >
                         {issue.imageUrl ? (
                             <Image
@@ -179,9 +175,9 @@ function IssueCard({
                             <div className="w-6 h-6 bg-gray-100 dark:bg-gray-800 rounded-md"></div>
                         )}
                         <span className="text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white hover:font-semibold">
-                            {`${issue.repo}/${issue.owner}`}
+                            {`${issue.owner}/${issue.repo}`}
                         </span>
-                    </section>
+                    </Link>
                     <span className="text-xs text-gray-500 dark:text-gray-400">
                         {new Date(issue.publishedAt).toLocaleDateString(
                             "en-US",

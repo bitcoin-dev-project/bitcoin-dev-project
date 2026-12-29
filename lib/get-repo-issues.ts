@@ -11,6 +11,7 @@ const projectRepoMetadata = Object.entries(projects as Projects).map(
     ([_, project]) => ({
         name: project.name,
         owner: project.org,
+        repoUrl: project.repo_url,
         languages: project.lang,
         tags: project.tags
     })
@@ -38,6 +39,7 @@ export const getRepoIssues = async (): Promise<IssueCardElement[]> => {
                         owner: repo.owner,
                         languages: repo.languages,
                         repo: repo.name,
+                        repoUrl: repo.repoUrl,
                         tags: repo.tags,
                         number: parseInt(issue.url?.split("/").pop() || ""),
                         imageUrl: swapImageUrl(

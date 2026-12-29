@@ -44,6 +44,7 @@ export type IssueCardElement = RepositoryIssues & {
     owner: string
     languages: string[]
     repo: string
+    repoUrl: string
     number: number
 }
 
