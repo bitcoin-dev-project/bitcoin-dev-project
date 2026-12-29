@@ -144,5 +144,23 @@
       "bug"
     ],
     "imageUrl": "https://avatars.githubusercontent.com/u/1356600?u=332766210005f71b61f09f64ab2d6b9aad32f160&v=4"
+  },
+  {
+    "url": "https://github.com/jamaljsr/polar/issues/1423",
+    "publishedAt": "2026-12-29T10:08:41Z",
+    "title": "Bug: MCP bridge returns duplicate responses for concurrent same tool requests",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/1356600?u=332766210005f71b61f09f64ab2d6b9aad32f160&v=4"
+  },
+  {
+    "url": "https://github.com/jamaljsr/polar/issues/1424",
+    "publishedAt": "2026-12-29T11:02:40Z",
+    "title": "Bug: Ctrl+Shift+V pastes clipboard text twice in a node terminal",
+    "labels": [
+      "bug"
+    ],
+    "imageUrl": "https://avatars.githubusercontent.com/u/1356600?u=332766210005f71b61f09f64ab2d6b9aad32f160&v=4"
   }
 ]
